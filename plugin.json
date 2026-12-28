@@ -1,0 +1,16 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "ppt-beautify",
+  "description": "对用户提供的PPT/演示文稿做整体美化：先梳理叙事逻辑与页序，再统一配色、字体与版式，优化图片素材，精炼页面文字并补齐演讲备注，最终交付美化后的可编辑版本。适用于“美化PPT”“PPT太丑/太乱/过于简短”“帮我改PPT版式”等请求。",
+  "extensions": {
+    "com.doubao": {
+      "displayName": {
+        "zh": "PPT美化助手"
+      },
+      "displayDescription": {
+        "zh": "一句话让PPT变好看：通读原稿后梳理逻辑与顺序，统一配色、字体、字号与行距，对齐版式并规范图片，精炼内容并补写每页讲稿备注，交付可直接使用的美化版PPT。"
+      },
+      "icon": "./com.doubao/assets/icon.png"
+    }
+  }
+}
